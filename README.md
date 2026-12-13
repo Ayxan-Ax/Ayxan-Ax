@@ -1,6 +1,6 @@
-<img width="451" height="443" alt="image" src="https://github.com/user-attachments/assets/1ae1134c-a7f3-4226-a56a-a0210214ce66" /># Hi, I'm Ayxan Axundov 👋
+# Hi, I'm Ayxan Axundov 👋
 
-<img align="right" width="180" src="avatar.png" alt="Ayxan">
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/1ae1134c-a7f3-4226-a56a-a0210214ce66" />
 
 2nd-year IT student passionate about building full-stack web applications with **React**, **Next.js**, **TypeScript**, and **Node.js**, plus a healthy amount of coffee ☕.
 
