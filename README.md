@@ -1,4 +1,6 @@
-# Hi, I'm Ayxan Axundov 👋
+<img width="451" height="443" alt="image" src="https://github.com/user-attachments/assets/1ae1134c-a7f3-4226-a56a-a0210214ce66" /># Hi, I'm Ayxan Axundov 👋
+
+<img align="right" width="180" src="avatar.png" alt="Ayxan">
 
 2nd-year IT student passionate about building full-stack web applications with **React**, **Next.js**, **TypeScript**, and **Node.js**, plus a healthy amount of coffee ☕.
 
@@ -38,4 +40,4 @@
 
 ## Contact
 
-📫 **Email:** your-email@gmail.com 💼 **LinkedIn:** [your-linkedin](https://linkedin.com/in/your-linkedin)
+📫 **Email:** [ayxana009@gmail.com](mailto:ayxana009@gmail.com) 💼 **LinkedIn:** [ayxan-axundov](https://www.linkedin.com/in/ayxan-axundov-15690b404/)
